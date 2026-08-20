@@ -1,0 +1,1889 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <title>FUTURECODE SOLUTIONS | PCAT</title>
+
+
+
+    <style>
+
+
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f5f7fa;
+
+            color: #222;
+
+            line-height: 1.6;
+
+        }
+
+
+
+        /* =========================
+
+            NAVEGACIÓN
+
+        ========================== */
+
+
+
+        header {
+
+            background-color: #ffffff;
+
+            padding: 20px 8%;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+        }
+
+
+
+        nav {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+        }
+
+
+
+        .logo {
+
+            font-size: 22px;
+
+            font-weight: bold;
+
+        }
+
+
+
+        .back-link {
+
+            text-decoration: none;
+
+            color: #222;
+
+            font-weight: bold;
+
+        }
+
+
+
+        .back-link:hover {
+
+            text-decoration: underline;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            PRESENTACIÓN
+
+        ========================== */
+
+
+
+        .project-hero {
+
+            padding: 90px 8% 70px;
+
+            text-align: center;
+
+            background-color: #ffffff;
+
+        }
+
+
+
+        .project-hero h1 {
+
+            font-size: 45px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+
+        .project-hero h2 {
+
+            font-size: 25px;
+
+            font-weight: normal;
+
+            margin-bottom: 25px;
+
+        }
+
+
+
+        .project-hero p {
+
+            max-width: 800px;
+
+            margin: auto;
+
+            font-size: 18px;
+
+            color: #555;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            INFORMACIÓN
+
+        ========================== */
+
+
+
+        .project-info {
+
+            padding: 70px 8%;
+
+        }
+
+
+
+        .info-container {
+
+            max-width: 1000px;
+
+            margin: auto;
+
+        }
+
+
+
+        .project-info h2 {
+
+            font-size: 32px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+
+        .project-info p {
+
+            margin-bottom: 20px;
+
+            color: #444;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            TECNOLOGÍAS
+
+        ========================== */
+
+
+
+        .technologies {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            margin-top: 25px;
+
+        }
+
+
+
+        .technology {
+
+            background-color: #222;
+
+            color: white;
+
+            padding: 8px 16px;
+
+            border-radius: 20px;
+
+            font-size: 14px;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            MÓDULOS
+
+        ========================== */
+
+
+
+        .features {
+
+            padding: 70px 8%;
+
+            background-color: #ffffff;
+
+        }
+
+
+
+        .features-container {
+
+            max-width: 1000px;
+
+            margin: auto;
+
+        }
+
+
+
+        .features h2 {
+
+            font-size: 32px;
+
+            margin-bottom: 35px;
+
+        }
+
+
+
+        .features-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 20px;
+
+        }
+
+
+
+        .feature-card {
+
+            background-color: #f5f7fa;
+
+            padding: 25px;
+
+            border-radius: 12px;
+
+            border: 1px solid #e5e5e5;
+
+        }
+
+
+
+        .feature-card h3 {
+
+            margin-bottom: 10px;
+
+        }
+
+
+
+        .feature-card p {
+
+            color: #555;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            GALERÍA DE IMÁGENES
+
+        ========================== */
+
+
+
+        .gallery {
+
+            padding: 80px 8%;
+
+        }
+
+
+
+        .gallery-container {
+
+            max-width: 1200px;
+
+            margin: auto;
+
+        }
+
+
+
+        .gallery h2 {
+
+            font-size: 32px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+
+        .gallery-intro {
+
+            margin-bottom: 40px;
+
+            color: #555;
+
+        }
+
+
+
+        .gallery-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 30px;
+
+        }
+
+
+
+        .gallery-item {
+
+            background-color: #ffffff;
+
+            border-radius: 12px;
+
+            overflow: hidden;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+
+
+        /* Ajustes específicos para visualizar las capturas completas */
+
+        .gallery-item img {
+
+            width: 100%;
+
+            height: auto;
+
+            max-height: 400px;
+
+            object-fit: contain;
+
+            background-color: #1e1e1e;
+
+            display: block;
+
+        }
+
+
+
+        .gallery-item-content {
+
+            padding: 20px;
+
+            margin-top: auto;
+
+        }
+
+
+
+        .gallery-item-content h3 {
+
+            margin-bottom: 8px;
+
+            font-size: 20px;
+
+        }
+
+
+
+        .gallery-item-content p {
+
+            color: #555;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            APRENDIZAJES
+
+        ========================== */
+
+
+
+        .learning {
+
+            padding: 80px 8%;
+
+            background-color: #ffffff;
+
+        }
+
+
+
+        .learning-container {
+
+            max-width: 1000px;
+
+            margin: auto;
+
+        }
+
+
+
+        .learning h2 {
+
+            font-size: 32px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+
+        .learning ul {
+
+            padding-left: 25px;
+
+        }
+
+
+
+        .learning li {
+
+            margin-bottom: 12px;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            BOTONES
+
+        ========================== */
+
+
+
+        .btn {
+
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 13px 25px;
+
+            background-color: #222;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 6px;
+
+        }
+
+
+
+        .btn:hover {
+
+            opacity: 0.85;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            FOOTER
+
+        ========================== */
+
+
+
+        footer {
+
+            background-color: #222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 30px 8%;
+
+        }
+
+
+
+
+
+        /* =========================
+
+            RESPONSIVE
+
+        ========================== */
+
+
+
+        @media (max-width: 768px) {
+
+
+
+            .project-hero h1 {
+
+                font-size: 35px;
+
+            }
+
+
+
+            .project-hero h2 {
+
+                font-size: 21px;
+
+            }
+
+
+
+            .features-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+
+            .gallery-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+
+            .gallery-item img {
+
+                max-height: 300px;
+
+            }
+
+
+
+            nav {
+
+                gap: 15px;
+
+            }
+
+
+
+            .logo {
+
+                font-size: 18px;
+
+            }
+
+
+
+        }
+
+
+
+    </style>
+
+
+
+</head>
+
+
+
+
+
+<body>
+
+
+
+
+
+    <!-- =========================
+
+         NAVEGACIÓN
+
+    ========================== -->
+
+
+
+    <header>
+
+
+
+        <nav>
+
+
+
+            <div class="logo">
+
+                Darlin Dayana Gómez Vargas
+
+            </div>
+
+
+
+            <a href="../../index.html" class="back-link">
+
+                ← Volver al portafolio
+
+            </a>
+
+
+
+        </nav>
+
+
+
+    </header>
+
+
+
+
+
+
+
+    <main>
+
+
+
+
+
+        <!-- =========================
+
+             PRESENTACIÓN
+
+        ========================== -->
+
+
+
+        <section class="project-hero">
+
+
+
+            <h1>
+
+                FUTURECODE SOLUTIONS
+
+            </h1>
+
+
+
+            <h2>
+
+                Plataforma de Control de Activos Tecnológicos (PCAT)
+
+            </h2>
+
+
+
+            <p>
+
+                Sistema web desarrollado para facilitar la gestión,
+
+                control y seguimiento de los activos tecnológicos de
+
+                una organización, permitiendo administrar información
+
+                de equipos, asignaciones, ubicaciones, inventario y
+
+                reportes.
+
+            </p>
+
+
+
+            <a href="#galeria" class="btn">
+
+                Ver capturas del proyecto
+
+            </a>
+
+
+
+        </section>
+
+
+
+
+
+
+
+        <!-- =========================
+
+             SOBRE EL PROYECTO
+
+        ========================== -->
+
+
+
+        <section class="project-info">
+
+
+
+            <div class="info-container">
+
+
+
+                <h2>
+
+                    Sobre el proyecto
+
+                </h2>
+
+
+
+                <p>
+
+                    FUTURECODE SOLUTIONS es un proyecto académico
+
+                    desarrollado para crear una plataforma orientada
+
+                    al control y administración de activos tecnológicos.
+
+                </p>
+
+
+
+                <p>
+
+                    La plataforma permite centralizar la información
+
+                    relacionada con los equipos tecnológicos de una
+
+                    organización, facilitando su registro, consulta,
+
+                    asignación y seguimiento.
+
+                </p>
+
+
+
+                <p>
+
+                    El sistema cuenta con diferentes módulos que
+
+                    permiten organizar y administrar la información
+
+                    relacionada con los activos tecnológicos.
+
+                </p>
+
+
+
+
+
+                <h2>
+
+                    Tecnologías utilizadas
+
+                </h2>
+
+
+
+                <div class="technologies">
+
+
+
+                    <span class="technology">PHP</span>
+
+
+
+                    <span class="technology">SQL Server</span>
+
+
+
+                    <span class="technology">HTML</span>
+
+
+
+                    <span class="technology">CSS</span>
+
+
+
+                    <span class="technology">XAMPP</span>
+
+
+
+                    <span class="technology">Visual Studio Code</span>
+
+
+
+                    <span class="technology">Git</span>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+
+
+        <!-- =========================
+
+             MÓDULOS
+
+        ========================== -->
+
+
+
+        <section class="features">
+
+
+
+            <div class="features-container">
+
+
+
+                <h2>
+
+                    Módulos principales
+
+                </h2>
+
+
+
+                <div class="features-grid">
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>💻 Activos</h3>
+
+
+
+                        <p>
+
+                            Registro y administración de los activos
+
+                            tecnológicos de la organización.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>📦 Inventario físico</h3>
+
+
+
+                        <p>
+
+                            Control y seguimiento del inventario
+
+                            físico de los equipos.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>👤 Asignaciones</h3>
+
+
+
+                        <p>
+
+                            Administración de los activos asignados
+
+                            a los diferentes usuarios.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>🏷️ Categorías</h3>
+
+
+
+                        <p>
+
+                            Organización de los activos mediante
+
+                            diferentes categorías.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>🔖 Marcas</h3>
+
+
+
+                        <p>
+
+                            Registro y administración de las marcas
+
+                            de los equipos tecnológicos.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>📍 Ubicaciones</h3>
+
+
+
+                        <p>
+
+                            Administración de las ubicaciones donde
+
+                            se encuentran los activos.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>⚙️ Tipos de activo</h3>
+
+
+
+                        <p>
+
+                            Clasificación de los diferentes tipos
+
+                            de activos tecnológicos.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                    <div class="feature-card">
+
+
+
+                        <h3>📊 Reportes</h3>
+
+
+
+                        <p>
+
+                            Consulta de información y generación
+
+                            de reportes relacionados con los activos.
+
+                        </p>
+
+
+
+                    </div>
+
+
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+
+
+        <!-- =========================
+
+             GALERÍA
+
+        ========================== -->
+
+
+
+        <section class="gallery" id="galeria">
+
+
+
+            <div class="gallery-container">
+
+
+
+                <h2>
+
+                    Galería del proyecto
+
+                </h2>
+
+
+
+                <p class="gallery-intro">
+
+                    Estas son algunas de las interfaces principales
+
+                    desarrolladas para la plataforma PCAT.
+
+                </p>
+
+
+
+
+
+                <div class="gallery-grid">
+
+
+
+
+
+                    <!-- LOGIN -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-login.jpg"
+
+                            alt="Pantalla de inicio de sesión de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Inicio de sesión
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Pantalla de acceso al sistema para
+
+                                usuarios autorizados.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- PANEL -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-panel.jpg"
+
+                            alt="Panel principal de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Panel principal
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Panel principal desde donde se puede
+
+                                acceder a los diferentes módulos.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- ACTIVOS -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-activos.jpg"
+
+                            alt="Módulo de activos de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Gestión de activos
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Administración y consulta de los
+
+                                activos tecnológicos registrados.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- ASIGNACIONES -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-asignaciones.jpg"
+
+                            alt="Módulo de asignaciones de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Asignaciones
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Control de los activos asignados
+
+                                a los diferentes usuarios.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- INVENTARIO -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-inventario.jpg"
+
+                            alt="Inventario físico de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Inventario físico
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Control y seguimiento del inventario
+
+                                tecnológico.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- CATEGORÍAS -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-categorias.jpg"
+
+                            alt="Categorías de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Categorías
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Organización de los activos según
+
+                                diferentes categorías.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- MARCAS -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-marcas.jpg"
+
+                            alt="Marcas de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Marcas
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Registro y administración de las
+
+                                marcas de los equipos.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- UBICACIONES -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-ubicaciones.jpg"
+
+                            alt="Ubicaciones de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Ubicaciones
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Gestión de las ubicaciones de los
+
+                                activos tecnológicos.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- TIPOS DE ACTIVO -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-tipos.jpg"
+
+                            alt="Tipos de activos de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Tipos de activo
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Clasificación de los diferentes
+
+                                tipos de activos tecnológicos.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <!-- REPORTES -->
+
+
+
+                    <div class="gallery-item">
+
+
+
+                        <img
+
+                            src="../../imagenes/pcat-reportes.jpg"
+
+                            alt="Reportes de PCAT"
+
+                        >
+
+
+
+                        <div class="gallery-item-content">
+
+
+
+                            <h3>
+
+                                Reportes
+
+                            </h3>
+
+
+
+                            <p>
+
+                                Consulta de información y generación
+
+                                de reportes relacionados con los activos.
+
+                            </p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+
+
+        <!-- =========================
+
+             APRENDIZAJES
+
+        ========================== -->
+
+
+
+        <section class="learning">
+
+
+
+            <div class="learning-container">
+
+
+
+                <h2>
+
+                    Aprendizajes y experiencia adquirida
+
+                </h2>
+
+
+
+                <ul>
+
+
+
+                    <li>
+
+                        Desarrollo de aplicaciones web utilizando
+
+                        PHP, HTML y CSS.
+
+                    </li>
+
+
+
+                    <li>
+
+                        Diseño y manejo de bases de datos utilizando
+
+                        SQL Server.
+
+                    </li>
+
+
+
+                    <li>
+
+                        Creación y administración de módulos para
+
+                        gestionar información.
+
+                    </li>
+
+
+
+                    <li>
+
+                        Integración entre una aplicación web y una
+
+                        base de datos.
+
+                    </li>
+
+
+
+                    <li>
+
+                        Organización y estructuración de proyectos
+
+                        de software.
+
+                    </li>
+
+
+
+                    <li>
+
+                        Uso de XAMPP, Visual Studio Code y Git.
+
+                    </li>
+
+
+
+                    <li>
+
+                        Resolución de problemas durante el desarrollo
+
+                        del proyecto.
+
+                    </li>
+
+
+
+                </ul>
+
+
+
+
+
+                <a href="../../index.html" class="btn">
+
+                    ← Volver a mi portafolio
+
+                </a>
+
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+    <!-- =========================
+
+         FOOTER
+
+    ========================== -->
+
+
+
+    <footer>
+
+
+
+        <p>
+
+            © 2026 Darlin Dayana Gómez Vargas | Portafolio
+
+        </p>
+
+
+
+    </footer>
+
+
+
+
+
+</body>
+
+
+
+</html> 
